@@ -4,10 +4,10 @@
 /* ===== DATOS DEL NEGOCIO (edita aquí) ===== */
 const NEGOCIO = {
   nombre: 'Paramotos Colombia',
-  whatsapp: '573112462313',            // WhatsApp de la bio de Instagram y de Facebook
+  whatsapp: '573134308017',            // WhatsApp de Luis: propuesta sin encargo (su decisión)
   mensajes: {
-    general: 'Hola Paramotos Colombia, vi su página web y quiero cotizar un repuesto para mi moto.',
-    envio: 'Hola Paramotos Colombia, vi su página web y quiero pedir un repuesto con envío contra entrega.',
+    general: 'Hola Luis, vi la propuesta de página web de Paramotos Colombia y quiero saber más.',
+    envio: 'Hola Luis, vi la propuesta de página web de Paramotos Colombia y quiero saber más.',
   },
   mapa: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Paramotos Colombia, Barrio El Aeropuerto, Cúcuta'),
   instagram: 'https://www.instagram.com/paramotos_colombia/',
